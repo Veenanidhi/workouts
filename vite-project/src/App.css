@@ -1,0 +1,12 @@
+.card{
+  border: 1px solid #081e97;
+  padding: 16px;
+  margin: 16px;
+}
+
+.welcome{
+  color: green;
+}
+.login{
+  color: red;
+}

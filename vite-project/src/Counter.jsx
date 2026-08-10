@@ -2,13 +2,14 @@ import {useState} from "react";
 import "./App.css"
 
 function Counter(){
+    //setCoount is a update function that updates the state of count
    const [count, setCount] = useState(0);
 
    const increment =() =>{
-    setCount(count + 1);
+    setCount(prevCount => prevCount + 1);
    }
     const decrement =() =>{
-    setCount(count - 1);
+    setCount(prevCount => prevCount - 1);
    }
    const reset =() =>{
     setCount(0);

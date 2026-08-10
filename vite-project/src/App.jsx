@@ -6,6 +6,7 @@ import Profile from "./Profile.jsx"
 import MyComponent from "./MyComponent.jsx"
 import Counter from "./Counter.jsx"
 import ColorPicker from "./ColorPicker.jsx"
+import Todo from "./Todo.jsx"
 
 function App() {
 
@@ -19,14 +20,9 @@ function App() {
 
   return (
     <>
-
-      <ColorPicker />
-
-
-
-
-
-
+      <Todo />
+      {/* <MyComponent /> */}
+      {/* <ColorPicker /> */}
 
 
 
